@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "powered=false": {
+      "model": "extraredstoneclock:block/redstone_clock"
+    },
+    "powered=true": {
+      "model": "extraredstoneclock:block/redstone_clock"
+    }
+  }
+}

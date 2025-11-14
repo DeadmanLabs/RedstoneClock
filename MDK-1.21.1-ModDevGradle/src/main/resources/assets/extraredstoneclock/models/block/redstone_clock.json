@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "extraredstoneclock:block/redstone_clock"
+  }
+}
